@@ -1,0 +1,14 @@
+pandas>=1.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+plotly>=5.0.0
+langchain_groq>=0.1.0
+gradio==4.20.0
+openpyxl>=3.0.0
+xlrd>=2.0.0
+uuid-utils>=0.7.0
+tokenizers>=0.13.0
+safetensors>=0.3.0
+setuptools-rust>=1.5.0
+wheel>=0.37.0
+setuptools>=65.0.0
